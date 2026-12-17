@@ -1,0 +1,308 @@
+{
+  "site": {
+    "logo": "Y·MC",
+    "nameEn": "Yeh Ming Chun",
+    "nameZh": "葉明君",
+    "greeting": "Hi, I'm",
+    "roles": "Industrial Design / Product Design\nGraphic Design / UI Design",
+    "intro": "具工業設計背景、正在清大藝術與設計碩士班就讀，熟悉 3D CAD。曾在 Cooler Master 參與兩款量產散熱產品的開發，經手原型測試、供應商協調與 CMF 設計。",
+    "email": "st99080@gmail.com",
+    "phone": "+886 903 331 174",
+    "location": "Taiwan",
+    "year": "2026",
+    "resumePdf": "files/Yeh_Ming_Chun_Resume.pdf",
+    "portfolioPdf": "files/Yeh_Ming_Chun_Portfolio.pdf",
+    "marquee": [
+      "Product Design",
+      "CMF",
+      "Industrial Equipment",
+      "UI Design",
+      "Exoskeleton",
+      "Human Factors",
+      "Mass Production",
+      "Prototyping"
+    ],
+    "stats": [
+      {
+        "value": "02",
+        "label": "量產產品\nMass-produced at Cooler Master"
+      },
+      {
+        "value": "Gold",
+        "label": "MUSE Design Awards 2026\nProduct Design"
+      },
+      {
+        "value": "1st",
+        "label": "全國專題製作競賽\nIndustrial Design category"
+      }
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "accent": "#9db7d8",
+    "displayFont": "Archivo",
+    "bodyFont": "Inter",
+    "gridColumns": "2",
+    "showMarquee": true,
+    "showStats": true
+  },
+  "projects": [
+    {
+      "slug": "aio",
+      "hidden": false,
+      "titleZh": "水冷頭設計",
+      "title": "SI AIO Cooler Design",
+      "subtitle": "Cooler Master · 量產提案",
+      "category": "Product Design / CMF",
+      "year": "2025",
+      "context": "Cooler Master 訊凱國際 實習",
+      "designer": "賴玨妤、葉明君",
+      "role": "負責 C 方向提案；客戶最終選定 C-2",
+      "award": "",
+      "summary": "客戶希望這款水冷頭作為 SI 版本使用。因為關稅問題，我們只有一週可以完成設計，在邊做邊學的過程中累積了許多製程上的新知識。",
+      "summaryEn": "The client needed an SI version of this AIO cooler. Due to customs-related issues we had only one week to complete the design, and learned a great deal about manufacturing processes along the way.",
+      "highlights": [
+        {
+          "t": "Research",
+          "d": "研究使用者的擺放情境，發現最常被看見的位置是機殼的前方與右側。"
+        },
+        {
+          "t": "Design Direction",
+          "d": "向客戶提出 A、B、C 三個方向，我負責 C 案，發展出凸透鏡原理（C-1）與圓轉方底座（C-2）兩種造型。"
+        },
+        {
+          "t": "Design Features",
+          "d": "外殼採霧面透明處理，呈現果凍般的質感，並加上 pattern 效果。"
+        },
+        {
+          "t": "Production Modeling",
+          "d": "與 RD 溝通建模與模具需注意的地方，修正拔模角問題，並調整導光件與外殼距離，讓燈珠不那麼明顯。"
+        }
+      ],
+      "cover": "images/aio/cover.jpg",
+      "images": [
+        "images/aio/01.jpg",
+        "images/aio/02.jpg"
+      ]
+    },
+    {
+      "slug": "cdu",
+      "hidden": false,
+      "titleZh": "工業機台設計 CDU",
+      "title": "CDU 2500W",
+      "subtitle": "Cooler Master · 實際出貨",
+      "category": "Industrial Equipment / UI",
+      "year": "2025",
+      "context": "Cooler Master 訊凱國際 實習",
+      "designer": "葉明君",
+      "role": "外觀破孔、直覺設計、介面設計、供應商打樣追蹤",
+      "award": "",
+      "summary": "CDU 主要用來協助伺服器散熱。相較於消費性產品的外觀設計，這個案子我更注重使用者體驗與直覺設計。",
+      "summaryEn": "The CDU assists in server cooling. Compared with the appearance design of consumer products, I put greater emphasis on user experience and intuitive design.",
+      "highlights": [
+        {
+          "t": "Design Definition",
+          "d": "比較多種破孔設計後，選擇單元型破孔，最專業也最符合機台的設計語彙。"
+        },
+        {
+          "t": "Intuitive Design",
+          "d": "模擬使用情境後發現使用者看不到頂端標籤，改為環繞貼紙；風扇安裝指示移到最下方，讓方向一目了然。"
+        },
+        {
+          "t": "UI Design",
+          "d": "分別為小型與大型 CDU 設計兩套介面，讓使用者看得清楚、容易操作與理解。"
+        },
+        {
+          "t": "Manufacturer",
+          "d": "製造商不在台灣，持續追蹤打樣進度；第一次樣品字體顏色出錯，立即協調修正，確認組裝與絲印後出貨。"
+        }
+      ],
+      "cover": "images/cdu/cover.jpg",
+      "images": [
+        "images/cdu/01.jpg",
+        "images/cdu/02.jpg"
+      ]
+    },
+    {
+      "slug": "repaw",
+      "hidden": false,
+      "titleZh": "RE:PAW",
+      "title": "模組化外骨骼復健系統",
+      "subtitle": "Modular Exoskeleton Rehabilitation System for Dogs",
+      "category": "Product Design / App",
+      "year": "2026",
+      "context": "畢業專題",
+      "designer": "葉明君（主設計師）、黃詩涵、賴品蓁",
+      "role": "繪圖、建模、安排訪談、模型製作與測試、App 編寫、渲染、議題發想",
+      "award": "全國專題製作競賽 第一名\nMUSE Design Awards — Product Design Gold Winner",
+      "summary": "RE:PAW 是以「預防犬隻術後二次傷害」為核心的外骨骼復健系統，用限制關節活動角度取代傳統關籠，讓犬隻能在安全範圍內活動與復健。系統採模組化與輕量化設計，可依受傷部位與復健階段調整。",
+      "summaryEn": "RE:PAW is an exoskeleton rehabilitation system that prevents secondary injury after surgery in dogs. Instead of caging, it limits joint angles so dogs can move and recover safely. The modular, lightweight system adapts to the injured area and the stage of recovery.",
+      "highlights": [
+        {
+          "t": "Concept",
+          "d": "「限制動作，而非限制空間」。訪談三間動物醫院與機械系專家後，找到限制過度與不足之間的平衡點。"
+        },
+        {
+          "t": "Rehabilitation Stages",
+          "d": "Phase 1 固定、Phase 2 限制（可自由調整範圍）、Phase 3 自由（取下固定扣，只做保護）。"
+        },
+        {
+          "t": "Modular Wear",
+          "d": "單腳即可使用，另一腳搭配壓力平衡設計；也可以只選購腕關節或止滑等區域模組。"
+        },
+        {
+          "t": "App",
+          "d": "將獸醫的復健醫囑直接傳到飼主端，協助記錄並引導犬隻在家中進行復健。"
+        }
+      ],
+      "cover": "images/repaw/cover.jpg",
+      "images": [
+        "images/repaw/01.jpg",
+        "images/repaw/02.jpg"
+      ]
+    },
+    {
+      "slug": "roaster",
+      "hidden": false,
+      "titleZh": "烘磨機",
+      "title": "Bean Roasting & Grinding Machine",
+      "subtitle": "職人咖啡產學合作",
+      "category": "Product Design / Appliance",
+      "year": "2024",
+      "context": "產學合作案",
+      "designer": "葉明君",
+      "role": "訪談、原理研究、草圖、建模、材質定義、渲染",
+      "award": "職人咖啡產學合作案 佳作",
+      "summary": "結合烘豆機與磨豆機，再加上秤重包裝功能，從烘豆到包裝一次到位，替使用者省下許多工序。造型以三角元素設計，讓高溫的烘豆桶不影響旁邊的機台，搭配可快速收納的托盤與側面操作面板。",
+      "summaryEn": "A machine that combines roasting, grinding, weighing and packing in one flow. A triangular form keeps the hot drum away from neighbouring equipment, with a stowable tray and a side control panel.",
+      "highlights": [
+        {
+          "t": "Craftsman Interview",
+          "d": "咖啡店老闆常在烘豆場與店面之間奔波，烘好的豆子還要另外冷卻、磨豆、密封保存。"
+        },
+        {
+          "t": "Problem Analysis",
+          "d": "台灣多使用處理好的進口豆，因此捨棄脫殼功能，改往「烘豆後直接磨豆＋秤重包裝」發展。"
+        },
+        {
+          "t": "Usage Process",
+          "d": "入豆 → 烘豆取樣 → 銀皮集中 → 冷卻 → 選擇磨豆 → 秤重包裝，全程由後方進出風。"
+        },
+        {
+          "t": "Material Definition",
+          "d": "接觸熱源的烘豆桶用鋁件，導熱好且成本合理；其餘部件為量產考量採塑膠射出。"
+        }
+      ],
+      "cover": "images/roaster/cover.jpg",
+      "images": [
+        "images/roaster/01.jpg",
+        "images/roaster/02.jpg"
+      ]
+    }
+  ],
+  "about": {
+    "portrait": "images/about/portrait.jpg",
+    "headline": "Application / Apple Product Design Engineering Intern",
+    "text": "Art and Design master's student with an industrial design background and 3D CAD training. Supported development of two mass-produced cooling products at Cooler Master, with experience in prototype testing, supplier coordination, and color, material, and finish (CMF) design.",
+    "experience": [
+      {
+        "when": "2024–2025",
+        "title": "Cooler Master — Industrial Design Intern, IDEATE",
+        "desc": "TUF GAMING LC III 360 ARGB (mass-produced AIO liquid cooler): defined the CMF direction, designed surface patterns, created product renderings, and tested prototypes.\nCDU 2500W (mass-produced): collaborated with a product management intern on ventilation, surface patterns and user interface design; coordinated prototyping and testing with suppliers through customer shipment."
+      }
+    ],
+    "education": [
+      {
+        "when": "In progress",
+        "title": "National Tsing Hua University",
+        "desc": "Master's Program in Art and Design\nFocus: product and user-centered service design."
+      },
+      {
+        "when": "2022–2026",
+        "title": "Ming Chi University of Technology",
+        "desc": "Department of Industrial Design\nFocus: exoskeletons and human factors design."
+      }
+    ],
+    "awards": [
+      {
+        "when": "2026",
+        "title": "MUSE Design Awards | Product Design",
+        "desc": "Gold Winner"
+      },
+      {
+        "when": "2026",
+        "title": "National Student Practical Project Competition",
+        "desc": "First Place · Industrial Design category"
+      },
+      {
+        "when": "2024",
+        "title": "Creative Integration Competition",
+        "desc": "First Place · Interdisciplinary category"
+      },
+      {
+        "when": "2024",
+        "title": "Coffee Roaster Design Competition",
+        "desc": "Honorable Mention · Industry–academia collaboration"
+      }
+    ],
+    "leadership": [
+      {
+        "when": "2026",
+        "title": "Design Lead — Graduation Exhibition Committee",
+        "desc": "New Generation Design Exhibition and on-campus graduation exhibition."
+      },
+      {
+        "when": "2024",
+        "title": "Event Director — Industrial Design Student Union",
+        "desc": "Joint Design Week and a three-department camp."
+      },
+      {
+        "when": "2023",
+        "title": "Dance Instructor — Dance Club",
+        "desc": "Hosted a mini showcase and coordinated a graduation farewell event."
+      }
+    ],
+    "activities": [
+      {
+        "when": "2026",
+        "title": "Ministry of Education Overseas Training Program in Art and Design",
+        "desc": ""
+      },
+      {
+        "when": "2024",
+        "title": "STEM Interdisciplinary Talent Development Program",
+        "desc": ""
+      },
+      {
+        "when": "2022",
+        "title": "Orchid VIP leather fragrance flower gift box production team",
+        "desc": ""
+      },
+      {
+        "when": "Ongoing",
+        "title": "IntelPro IC board design project",
+        "desc": ""
+      },
+      {
+        "when": "Ongoing",
+        "title": "Netflix location reality program production collaboration proposal",
+        "desc": ""
+      }
+    ],
+    "certifications": [
+      "Certified SOLIDWORKS Associate (CSWA)",
+      "Generative AI Certification – Level B",
+      "Visual Communication Design – Level C"
+    ],
+    "software": [
+      "Creo",
+      "SOLIDWORKS",
+      "Rhino",
+      "KeyShot",
+      "Illustrator",
+      "Photoshop",
+      "Figma",
+      "Blender"
+    ]
+  }
+}

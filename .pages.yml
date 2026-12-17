@@ -1,0 +1,172 @@
+# Pages CMS 後台設定（app.pagescms.org 會讀這個檔案）
+media:
+  - name: images
+    label: 圖片
+    input: images
+    output: /images
+    categories: [image]
+  - name: files
+    label: PDF 檔案
+    input: files
+    output: /files
+    categories: [document]
+
+content:
+  # ---------------------------------------------------------------
+  - name: site
+    label: 基本資料與首頁
+    type: file
+    path: content.json
+    fields:
+      - name: site
+        label: 基本資料
+        type: object
+        fields:
+          - { name: logo, label: Logo 文字, type: string }
+          - { name: nameZh, label: 中文姓名, type: string }
+          - { name: nameEn, label: 英文姓名, type: string }
+          - { name: greeting, label: 首頁問候語（名字前面那行）, type: string }
+          - { name: roles, label: 專長（可換行）, type: text }
+          - { name: intro, label: 首頁自我介紹, type: text }
+          - { name: email, label: Email, type: string }
+          - { name: phone, label: 電話（留空就不顯示）, type: string }
+          - { name: location, label: 所在地, type: string }
+          - { name: year, label: 年份（頁尾與首頁）, type: string }
+          - name: resumePdf
+            label: 履歷 PDF（留空就不顯示下載按鈕）
+            type: file
+            options: { media: files }
+          - name: portfolioPdf
+            label: 完整作品集 PDF（留空就不顯示下載按鈕）
+            type: file
+            options: { media: files }
+          - { name: marquee, label: 跑馬燈關鍵字, type: string, list: true }
+          - name: stats
+            label: 首頁重點數字
+            type: object
+            list: { max: 4 }
+            fields:
+              - { name: value, label: 大字（例如 02、Gold）, type: string }
+              - { name: label, label: 說明（可換行）, type: text }
+      - name: theme
+        label: 設計設定
+        type: object
+        fields:
+          - name: mode
+            label: 整體配色
+            type: select
+            options:
+              values:
+                - { value: dark, label: 深色 }
+                - { value: light, label: 淺色 }
+          - name: accent
+            label: 強調色（色碼，例如 #9db7d8）
+            type: string
+            description: 用在獎項標籤、年份、連結等小地方。
+          - name: displayFont
+            label: 標題字體
+            type: select
+            options:
+              values: [Archivo, Inter, Space Grotesk, Manrope, Sora, Syne, DM Sans, Outfit, Noto Sans TC]
+          - name: bodyFont
+            label: 內文字體
+            type: select
+            options:
+              values: [Inter, DM Sans, Manrope, Noto Sans TC, IBM Plex Sans]
+          - name: gridColumns
+            label: 作品列表欄數
+            type: select
+            options:
+              values:
+                - { value: "1", label: 1 欄（大圖） }
+                - { value: "2", label: 2 欄（錯位排列） }
+                - { value: "3", label: 3 欄 }
+          - { name: showMarquee, label: 顯示跑馬燈, type: boolean }
+          - { name: showStats, label: 顯示重點數字, type: boolean }
+      - name: projects
+        label: 作品
+        type: object
+        list: true
+        fields:
+          - { name: titleZh, label: 作品名稱（大標）, type: string, required: true }
+          - { name: title, label: 副標 / 英文名稱, type: string }
+          - { name: slug, label: 網址代號（英文小寫，不能重複）, type: string, required: true }
+          - { name: hidden, label: 暫時隱藏這個作品, type: boolean }
+          - { name: subtitle, label: 補充說明, type: string }
+          - { name: category, label: 分類, type: string }
+          - { name: year, label: 年份, type: string }
+          - { name: context, label: 背景（例如：實習、畢業專題）, type: string }
+          - { name: designer, label: 設計師, type: string }
+          - { name: role, label: 負責內容, type: text }
+          - { name: award, label: 獎項（可換行，留空就不顯示）, type: text }
+          - { name: summary, label: 中文簡介, type: text }
+          - { name: summaryEn, label: 英文簡介, type: text }
+          - name: highlights
+            label: 設計流程重點
+            type: object
+            list: { max: 4 }
+            fields:
+              - { name: t, label: 標題, type: string }
+              - { name: d, label: 內容, type: text }
+          - name: cover
+            label: 封面圖（建議 4:3）
+            type: image
+            options: { media: images }
+          - name: images
+            label: 作品頁圖片（由上往下排列）
+            type: image
+            options:
+              media: images
+              multiple: { max: 30 }
+      - name: about
+        label: About 頁
+        type: object
+        fields:
+          - name: portrait
+            label: 大頭照
+            type: image
+            options: { media: images }
+          - { name: headline, label: 小標, type: string }
+          - { name: text, label: 自我介紹, type: text }
+          - name: experience
+            label: 經歷
+            type: object
+            list: true
+            fields:
+              - { name: when, label: 時間, type: string }
+              - { name: title, label: 標題, type: string }
+              - { name: desc, label: 說明（可換行）, type: text }
+          - name: education
+            label: 學歷
+            type: object
+            list: true
+            fields:
+              - { name: when, label: 時間, type: string }
+              - { name: title, label: 標題, type: string }
+              - { name: desc, label: 說明（可換行）, type: text }
+          - name: awards
+            label: 獎項
+            type: object
+            list: true
+            fields:
+              - { name: when, label: 時間, type: string }
+              - { name: title, label: 標題, type: string }
+              - { name: desc, label: 說明（可換行）, type: text }
+          - name: leadership
+            label: 領導經驗
+            type: object
+            list: true
+            fields:
+              - { name: when, label: 時間, type: string }
+              - { name: title, label: 標題, type: string }
+              - { name: desc, label: 說明（可換行）, type: text }
+          - name: activities
+            label: 其他活動
+            type: object
+            list: true
+            fields:
+              - { name: when, label: 時間, type: string }
+              - { name: title, label: 標題, type: string }
+              - { name: desc, label: 說明（可換行）, type: text }
+          - { name: software, label: 軟體技能, type: string, list: true }
+          - { name: certifications, label: 證照, type: string, list: true }
