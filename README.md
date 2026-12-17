@@ -1,6 +1,6 @@
 # 葉明君 作品集網站（GitHub Pages + Pages CMS 後台）
 
-- 網站：https://你的帳號.github.io
+- 網站：https://kiki20031113.github.io
 - 後台：https://app.pagescms.org（用 GitHub 帳號密碼登入）
 
 ## 檔案說明
